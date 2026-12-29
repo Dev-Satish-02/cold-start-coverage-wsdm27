@@ -1,0 +1,16 @@
+{
+  "alpha": 0.1,
+  "selected_window": 0.5,
+  "q_hat_cold": 0.9994648694992065,
+  "n_kept_cold_calib": 53473,
+  "n_instances": 20000,
+  "mean_n_cold_candidates": 85222.8452,
+  "theoretical_floor_size": 76700.56068,
+  "observed_cold_set_size": 75938.27735,
+  "floor_ratio": 0.9900615676959613,
+  "rank_ks_statistic": 0.07137289885162634,
+  "rank_ks_pvalue": 4.869107929088665e-89,
+  "rank_mean": 39018.48515,
+  "rank_median": 37441.5,
+  "runtime_seconds": 25.148589372634888
+}
